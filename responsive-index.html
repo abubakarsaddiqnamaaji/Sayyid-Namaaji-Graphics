@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>   
+<body>
+    <!-- Mobile Menu Button -->
+    <div class="md:hidden fixed top-4 right-4 z-50">
+        <button id="menuButton" class="text-white p-2 focus:outline-none">
+            <i class="fas fa-bars text-2xl"></i>
+        </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="fixed inset-0 bg-indigo-800 z-40 transform translate-x-full transition-transform duration-300 ease-in-out md:hidden">
+        <div class="flex flex-col h-full p-8">
+            <button id="closeMenu" class="self-end text-white mb-8">
+                <i class="fas fa-times text-2xl"></i>
+            </button>
+            <ul class="flex flex-col gap-6 text-white text-lg">
+                <li><a href="#" class="hover:text-indigo-300">Home</a></li>
+                <li><a href="#" class="hover:text-indigo-300">About Us</a></li>
+                <li><a href="#" class="hover:text-indigo-300">Services</a></li>
+                <li><a href="#" class="hover:text-indigo-300">Pages</a></li>
+                <li><a href="#" class="hover:text-indigo-300">Blog</a></li>
+                <li><a href="#" class="hover:text-indigo-300">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Top Nav -->
+    <nav class="hidden md:flex justify-between gap-x-4 p-4 bg-indigo-800 text-sm font-paragraph">
+        <div class="flex text-sm justify-between gap-x-4 ml-10 text-white">
+            <div><i class="fas fa-location-dot"></i></div>
+            <span>Kano, Nigeria</span>
+            <div><i class="fas fa-phone"></i></div>
+            <span>+234-703-0218-743</span>
+            <div><i class="material-icon"></i></div>
+            <span class="hidden lg:inline">sayyidnamaajigraphics@gmail.com</span>
+        </div>
+        <div class="text-white">
+            <span>Follow Us:</span>
+            <i class="fa-brands fa-facebook ml-2"></i>
+            <i class="fa-brands fa-twitter ml-2"></i>
+            <i class="fa-brands fa-linkedin ml-2"></i>
+        </div>
+    </nav>
+
+    <!-- Main Nav -->
+    <nav class="flex flex-wrap items-center justify-between p-4 md:p-6 bg-indigo-100 shadow-sm">
+        <img src="imgi_6_logo.svg" alt="1st Logo" class="h-8 md:h-auto">
+        
+        <!-- Desktop Menu -->
+        <ul class="hidden md:flex gap-x-6 text-lg font-paragraph">
+            <li class="hover:text-indigo-500"><a href="#">Home</a></li>
+            <li class="hover:text-indigo-500"><a href="#">About Us</a></li>
+            <li class="hover:text-indigo-500"><a href="#">Services</a></li>
+            <li class="hover:text-indigo-500"><a href="#">Pages</a></li>
+            <li class="hover:text-indigo-500"><a href="#">Blog</a></li>
+            <li class="hover:text-indigo-500"><a href="#">Contact</a></li>
+        </ul>
+        
+        <div class="flex gap-4 items-center">
+            <div class="flex gap-2">
+                <button class="p-2 bg-white text-indigo-500 hover:bg-indigo-500 hover:text-white rounded-full">
+                    <i class="fa-solid fa-search"></i>
+                </button>
+                <button class="p-2 bg-white text-indigo-500 hover:bg-indigo-500 hover:text-white rounded-full">
+                    <i class="fa-solid fa-shopping-cart"></i>
+                </button>
+            </div>
+            <a href="#" class="hidden md:block px-4 py-2 bg-indigo-800 text-white rounded hover:bg-black">
+                APPOINTMENT <i class="fa-solid fa-arrow-right ml-2"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-[url('imgi_64_why_bg_2.jpg')] bg-cover py-12 md:py-20">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="text-center md:text-left md:w-1/2 mb-8 md:mb-0">
+                    <h4 class="font-sans text-xl md:text-2xl mb-3 text-indigo-800">We Turn Ideas Into Stunning Visuals</h4>
+                    <h2 class="font-sans text-4xl md:text-7xl font-bold mb-5">Sayyid Namaaji <span class="text-indigo-800">Graphics</span></h2>
+                    <p class="text-sm md:text-base mb-6">Energistically harness ubiquitous imperatives without state of the art collaboration brand idea-sharing Monotonectally parallel task cross-unit experiences and front-end.</p>
+                    <div class="flex flex-col md:flex-row gap-4 justify-center md:justify-start">
+                        <a href="#" class="px-6 py-3 bg-indigo-800 text-white rounded hover:bg-black text-center">
+                            ABOUT US <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </a>
+                        <div class="flex items-center gap-4 justify-center">
+                            <button class="w-12 h-12 rounded-full bg-indigo-800 text-white flex items-center justify-center hover:bg-black">
+                                <i class="fa-solid fa-play"></i>
+                            </button>
+                            <div>
+                                <a href="#" class="block">WATCH OUR STORY</a>
+                                <p class="text-gray-500">Subscribe Now</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="hero_img_4_1.png" alt="hero-image" class="max-w-full h-auto">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-12 md:py-20">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row gap-8 items-center">
+                <div class="md:w-1/2 relative">
+                    <img src="imgi_10_about_3_1-shape.png" alt="shape background" class="absolute inset-0 object-contain opacity-90">
+                    <img src="imgi_11_about_3_1.png" alt="team" class="relative rounded-full shadow-lg">
+                </div>
+                <div class="md:w-1/2">
+                    <div class="flex items-center gap-2 mb-4">
+                        <img src="imgi_12_title_shape_2.svg" alt="title-shape">
+                        <h3 class="text-indigo-800 font-bold">ABOUT WEBTECK IT SOLUTIONS</h3>
+                    </div>
+                    <h3 class="text-3xl md:text-4xl font-bold mb-6">We Are Increasing Business Success With <span class="text-indigo-800">Technology</span></h3>
+                    <p class="text-gray-500 mb-6">Synergistically incentivize effective imperatives through fully researched intellectual capital. Appropriately fashion client-based.</p>
+                    
+                    <div class="bg-white shadow-lg rounded-lg p-6">
+                        <nav class="mb-6">
+                            <ul class="flex flex-wrap justify-around bg-indigo-800 p-4 text-white rounded-md font-bold text-sm md:text-base">
+                                <li>AWARD WINNING</li>
+                                <li>TECHNOLOGY INDEX</li>
+                            </ul>
+                        </nav>
+                        <div class="flex flex-col md:flex-row gap-6">
+                            <img class="rounded-md w-full md:w-1/3" src="imgi_13_about_3_1_1.jpg" alt="13-about-image">
+                            <div>
+                                <h3 class="font-bold text-xl md:text-2xl mb-4">An Award-Winning Company</h3>
+                                <p class="text-gray-500 mb-6">Monotonically matrix extensible applications and go forward communities. Synergistically extend client-based manufactured.</p>
+                                <a href="#" class="inline-block bg-indigo-800 text-white px-6 py-3 rounded hover:bg-black">
+                                    ABOUT MORE
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="bg-[url(imgi_64_why_bg_2.jpg)] bg-cover py-12 md:py-20">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-12">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <img src="imgi_12_title_shape_2.svg" alt="title-shape">
+                        <h3 class="text-indigo-500 font-bold">WHAT WE DO</h3>
+                    </div>
+                    <h3 class="text-3xl md:text-5xl text-white font-bold">We Provide Exclusive Service For <span class="text-indigo-500">Your Business</span></h3>
+                </div>
+                <a href="#" class="mt-6 md:mt-0 bg-indigo-500 px-6 py-3 text-white rounded hover:bg-black">
+                    VIEW ALL SERVICES <i class="fa-solid fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service Cards -->
+                <div class="bg-white rounded-lg p-6 shadow-lg text-center">
+                    <h4 class="font-bold text-xl mb-4">Software Services</h4>
+                    <p class="text-gray-500 mb-6">Continually Engage Customized informediarie and quality growth strategies.</p>
+                    <a href="#" class="inline-block bg-indigo-500 px-4 py-2 text-white rounded hover:bg-black">
+                        READ MORE <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                <!-- Repeat for other service cards -->
+                <!-- Add similar cards for Web Development, UI/UX Design, and Digital Marketing -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="py-12 md:py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-8">
+                <div class="lg:w-1/2">
+                    <div class="flex items-center gap-2 mb-4">
+                        <img src="imgi_12_title_shape_2.svg" alt="title-shape">
+                        <h3 class="text-indigo-500 font-bold">WHAT WE DO</h3>
+                    </div>
+                    <h3 class="text-3xl md:text-4xl font-bold mb-6">More Than 24+ Years Experience We Provide <span class="text-indigo-500">IT Services</span></h3>
+                    <p class="text-gray-500 mb-8">Collaboratively envisioneer user friendly supply chains and cross unit imperative. Authoritatively fabricate competitive resource and holistic solutions.</p>
+                    
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 border-4 border-indigo-500 rounded-full h-16 w-16 flex items-center justify-center">
+                                <span class="font-bold">90%</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Business Grow</h4>
+                                <p class="text-gray-500">Efficiently transition top-line ideas before market.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 border-4 border-indigo-500 rounded-full h-16 w-16 flex items-center justify-center">
+                                <span class="font-bold">95%</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Quality Products</h4>
+                                <p class="text-gray-500">Efficiently transition top-line ideas before market.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#" class="inline-block bg-indigo-500 px-6 py-3 text-white rounded hover:bg-black">
+                        LEARN MORE <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                <div class="lg:w-1/2">
+                    <img src="imgi_21_why_2_1.png" alt="picture" class="w-full h-auto">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="py-12 md:py-20">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <div class="flex items-center justify-center gap-2 mb-4">
+                    <img src="imgi_12_title_shape_2.svg" alt="title-shape">
+                    <h3 class="text-indigo-500 font-bold">LATEST PROJECT</h3>
+                </div>
+                <h3 class="text-3xl md:text-4xl font-bold">Our Recent Latest <span class="text-indigo-500">Projects</span></h3>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img class="w-full h-48 object-cover" src="imgi_23_project_2_2.jpg" alt="gallery-image">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold mb-4">Web Development</h4>
+                        <p class="text-gray-500">Distinctively enable premium expertise for multifunctional action items. Energistically benchmark worldwide communities</p>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img class="w-full h-48 object-cover" src="imgi_24_project_2_3.jpg" alt="gallery-image">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold mb-4">Website Design</h4>
+                        <p class="text-gray-500">Distinctively enable premium expertise for multifunctional action items. Energistically benchmark worldwide communities</p>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img class="w-full h-48 object-cover" src="imgi_22_project_2_1.jpg" alt="gallery-image">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold mb-4">IT Consultancy</h4>
+                        <p class="text-gray-500">Distinctively enable premium expertise for multifunctional action items. Energistically benchmark worldwide communities</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-indigo-600 bg-[url('imgi_65_counter_bg_1.png')] bg-cover py-12 md:py-20">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Stat Card 1 -->
+                <div class="text-center">
+                    <div class="bg-white p-4 rounded-full w-16 h-16 mx-auto mb-6">
+                        <img src="imgi_26_counter_1_1.svg" alt="" class="w-full h-full">
+                    </div>
+                    <h3 class="text-4xl font-extrabold text-white mb-2">986+</h3>
+                    <p class="text-white">Finished Project</p>
+                </div>
+                <!-- Repeat for other stat cards -->
+                <!-- Add similar cards for the remaining stats -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Process Section -->
+    <section class="py-12 md:py-20">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <div class="flex items-center justify-center gap-2 mb-4">
+                    <img src="imgi_12_title_shape_2.svg" alt="title-shape">
+                    <h3 class="text-indigo-500 font-bold">WORK PROCESS</h3>
+                </div>
+                <h3 class="text-3xl md:text-5xl font-bold">How to work <span class="text-indigo-500">it!</span></h3>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Process Card 1 -->
+                <div class="bg-white rounded-lg shadow-lg p-6 text-center">
+                    <img class="mx-auto mb-4 w-16" src="imgi_26_counter_1_1.svg" alt="process-icon">
+                    <h4 class="text-lg font-bold mb-2">Web Development</h4>
+                    <p class="text-gray-500 text-sm">Continua scale empowered metrics with cost effective innovation.</p>
+                </div>
+                <!-- Repeat for other process cards -->
+                <!-- Add similar cards for the remaining processes -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="bg-[url(imgi_45_tech_shape_1.png)] bg-cover py-12 md:py-20">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <div class="flex items-center justify-center gap-2 mb-4">
+                    <img src="imgi_12_title_shape_2.svg" alt="title-shape">
+                    <h3 class="text-indigo-500 font-bold">GREAT TEAM</h3>
+                </div>
+                <h3 class="text-3xl md:text-4xl font-bold">See Our Skilled Expert <span class="text-indigo-500">Team</span></h3>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Team Member 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden group hover:bg-indigo-500 hover:text-white transition-all duration-300">
+                    <img class="w-full h-64 object-cover" src="imgi_41_team_3_1.jpg" alt="team-member">
+                    <div class="p-6 text-center">
+                        <h4 class="text-xl font-bold mb-2 group-hover:text-white">Rayan Athels</h4>
+                        <p class="group-hover:text-white">Founder & CEO</p>
+                    </div>
+                </div>
+                <!-- Repeat for other team members -->
+                <!-- Add similar cards for other team members -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="bg-[url(imgi_67_testi_bg_3.jpg)] bg-cover py-12 md:py-20">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <div class="flex items-center justify-center gap-2 mb-4">
+                    <img src="imgi_12_title_shape_2.svg" alt="title-shape">
+                    <h3 class="text-indigo-500 font-bold">CUSTOMER FEEDBACK</h3>
+                </div>
+                <h3 class="text-3xl md:text-4xl text-white font-bold">What Happy Clients Says <br><span class="text-indigo-500">About Us?</span></h3>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial Card 1 -->
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <div class="relative">
+                        <img class="w-20 h-20 rounded-full mb-4" src="imgi_47_testi_3_2.jpg" alt="testimonial">
+                        <div class="absolute -bottom-2 left-0 bg-indigo-500 p-2 rounded-full">
+                            <img src="imgi_48_quote_left_3.svg" alt="quote" class="w-4 h-4">
+                        </div>
+                    </div>
+                    <p class="text-gray-500 mb-4">Objectively visualize error-free technology for B2B alignment. Monotonectally harness an expanded array of models via effective collaboration.</p>
+                    <h4 class="font-bold text-xl">Jackline Techie</h4>
+                    <p class="text-gray-500">CEO At Kormola</p>
+                </div>
+                <!-- Repeat for other testimonials -->
+                <!-- Add similar cards for other testimonials -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="bg-gray-50 py-12 md:py-20">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <div class="flex items-center justify-center gap-2 mb-4">
+                    <img src="imgi_12_title_shape_2.svg" alt="title-shape">
+                    <h3 class="text-indigo-500 font-bold">NEWS & ARTICLES</h3>
+                </div>
+                <h3 class="text-3xl md:text-4xl font-bold">Get Every Single Update<span class="text-indigo-500"> Blog</span></h3>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Blog Card 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img class="w-full h-48 object-cover" src="imgi_57_blog_1_4.jpg" alt="blog">
+                    <div class="p-6">
+                        <div class="flex gap-4 text-gray-500 text-sm mb-4">
+                            <span class="flex items-center">
+                                <i class="fa-solid fa-calendar mr-2"></i>
+                                19 Jan, 2025
+                            </span>
+                            <span class="flex items-center">
+                                <i class="fa-solid fa-comments mr-2"></i>
+                                4 Comments
+                            </span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-4 hover:text-indigo-500">Regional Manager & Limited Time Management</h4>
+                        <p class="text-gray-500 mb-4">Progressively Plagiarize Quality Metrics For impactful data. Assertively. Holistically existing magnetic</p>
+                        <hr class="mb-4">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <img src="imgi_55_author-1-1.png" alt="author" class="w-8 h-8 rounded-full">
+                                <span class="text-gray-500">By Themeholy</span>
+                            </div>
+                            <a href="#" class="text-gray-500 hover:text-indigo-500 flex items-center">
+                                READ MORE
+                                <i class="fa-solid fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Repeat for other blog posts -->
+                <!-- Add similar cards for other blog posts -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[url(imgi_69_footer_bg_2.jpg)] bg-cover text-white">
+        <!-- Newsletter Section -->
+        <div class="container mx-auto px-4 py-12">
+            <div class="flex flex-col md:flex-row items-center justify-center gap-8 border-b border-gray-700 pb-12">
+                <img src="imgi_6_logo.svg" alt="logo" class="h-12">
+                <div class="border-l-2 border-indigo-500 pl-8">
+                    <h3 class="text-2xl md:text-3xl font-bold">News Subscription</h3>
+                    <p>Get Latest Deals from Waker's Inbox & Subscribe Now</p>
+                </div>
+                <div class="flex w-full md:w-auto">
+                    <input type="email" placeholder="Email Address" 
+                           class="flex-1 p-4 bg-transparent border-2 border-gray-700 rounded-l-xl outline-none placeholder-white">
+                    <button class="bg-indigo-500 px-8 py-4 rounded-r-xl font-bold hover:bg-indigo-600">
+                        SUBSCRIBE
+                    </button>
+                </div>
+            </div>
+
+            <!-- Footer Content -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 py-12">
+                <!-- About Company -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6">ABOUT COMPANY</h3>
+                    <p class="text-gray-400 mb-6">Professionally redefine transparent ROI through low-risk high-yield imperatives. Progressively create empowered cost effective users via team driven.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="hover:text-indigo-500"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="hover:text-green-500"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#" class="hover:text-blue-400"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="hover:text-red-500"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" class="hover:text-indigo-400"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6">QUICK LINKS</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="hover:text-indigo-500">About Us</a></li>
+                        <li><a href="#" class="hover:text-indigo-500">Meet Our Team</a></li>
+                        <li><a href="#" class="hover:text-indigo-500">Our Projects</a></li>
+                        <li><a href="#" class="hover:text-indigo-500">Help & FAQs</a></li>
+                        <li><a href="#" class="hover:text-indigo-500">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Recent Posts -->
+                <div class="lg:col-span-2">
+                    <h3 class="text-xl font-bold mb-6">RECENT POSTS</h3>
+                    <div class="space-y-6">
+                        <!-- Recent Post 1 -->
+                        <div class="flex gap-4">
+                            <img src="imgi_60_recent-post-2-1.jpg" alt="post" class="w-24 h-24 rounded-lg object-cover">
+                            <div>
+                                <h4 class="font-bold hover:text-indigo-500">Unsatiable Entreatries May Collecting Power</h4>
+                                <div class="flex items-center gap-2 text-gray-400 mt-2">
+                                    <i class="fa-solid fa-calendar"></i>
+                                    <span>21 June, 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Recent Post 2 -->
+                        <div class="flex gap-4">
+                            <img src="imgi_61_recent-post-2-2.jpg" alt="post" class="w-24 h-24 rounded-lg object-cover">
+                            <div>
+                                <h4 class="font-bold hover:text-indigo-500">Unsatiable Entreatries May Collecting Power</h4>
+                                <div class="flex items-center gap-2 text-gray-400 mt-2">
+                                    <i class="fa-solid fa-calendar"></i>
+                                    <span>22 June, 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="bg-indigo-500">
+            <div class="container mx-auto px-4 py-4">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                    <p>Copyright © 2025 Themeholy. All Rights Reserved.</p>
+                    <p>Terms & Condition | Careers | Privacy Policy</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuButton = document.getElementById('menuButton');
+        const closeMenu = document.getElementById('closeMenu');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.remove('translate-x-full');
+        });
+
+        closeMenu.addEventListener('click', () => {
+            mobileMenu.classList.add('translate-x-full');
+        });
+    </script>
+</body>
+</html>
